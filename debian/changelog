@@ -1,8 +1,18 @@
-libperlio-utf8-strict-perl (0.008-1-deepin1) unstable; urgency=medium
+libperlio-utf8-strict-perl (0.010-1) unstable; urgency=medium
 
-  * Rebuild
+  * Team upload.
+  * Import upstream version 0.010.
+  * Declare compliance with Debian Policy 4.6.1.
 
- -- Deepin Packages Builder <packages@deepin.org>  Thu, 24 Nov 2022 07:24:19 +0800
+ -- gregor herrmann <gregoa@debian.org>  Sun, 30 Oct 2022 20:43:14 +0100
+
+libperlio-utf8-strict-perl (0.009-1) unstable; urgency=medium
+
+  * Team upload.
+  * Import upstream version 0.009.
+  * Declare compliance with Debian Policy 4.6.0.
+
+ -- gregor herrmann <gregoa@debian.org>  Mon, 10 Jan 2022 20:51:12 +0100
 
 libperlio-utf8-strict-perl (0.008-1) unstable; urgency=medium
 
